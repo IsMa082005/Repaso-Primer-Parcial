@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estación de Gasolina EMANU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Estación de Gasolina EMANU</h2>
+
+        <label for="clave">Seleccione el tipo de gasolina:</label>
+        <select id="clave">
+            <option value="A">A - Magna ($7.00/L)</option>
+            <option value="B">B - Premium ($7.50/L)</option>
+            <option value="C">C - Diesel ($5.00/L)</option>
+        </select>
+        <br><br>
+
+        <label for="litros">Ingrese litros consumidos:</label>
+        <input type="number" id="litros" placeholder="Litros">
+        <br><br>
+
+        <button onclick="calcularTotal()">Calcular total</button>
+        <br><br>
+
+        <h3 id="resultado"></h3>
+
+        <a href="index.html">
+            <button type="button" class="btn-regresar">REGRESAR</button>
+        </a>
+    </div>
+
+    <script src="estaciondegasolina.js"></script>
+</body>
+</html>
